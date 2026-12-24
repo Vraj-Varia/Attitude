@@ -34,7 +34,7 @@ export default function Navbar({ onOpenBooking }) {
         <div className="nav-pill-glass">
           {/* Brand Logo matching reference.jpeg */}
           <a href="#" className="nav-brand-text">
-            ATTITUDE SALON
+            ATTITUDE
           </a>
 
           {/* Center Links matching reference.jpeg */}
